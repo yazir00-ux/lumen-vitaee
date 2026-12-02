@@ -1,0 +1,6 @@
+{
+  "name": "Versículo por Hora",
+  "description": "Aplicación minimalista de versículos bíblicos Reina-Valera 1960 cada hora con notificación persistente, sistema anti-repetición y código fuente completo en Android Kotlin.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
